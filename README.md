@@ -1,36 +1,37 @@
 # CLI Utils
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.6+](https://img.shields.io/badge/python-3.6+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.6+-blue.svg)](https://www.python.org/)
 
-A small collection of practical command-line utilities written in pure Python.
+A small collection of Python command-line utilities. No third-party dependencies.
 
 ## Tools
 
-### 1. File Organizer (`file_organizer.py`)
-Organize files in a directory by extension into subfolders.
+### File organizer (`file_organizer.py`)
+
+Organize files in a directory into subfolders by file extension.
 
 ```bash
 python file_organizer.py /path/to/directory
 ```
 
-### 2. Text Stats (`text_stats.py`)
-Get basic statistics about a text file (lines, words, characters).
+### Text stats (`text_stats.py`)
+
+Print line, word, and character counts for a text file.
 
 ```bash
 python text_stats.py file.txt
 ```
 
 ## Installation
-No dependencies required. Just clone and run with Python 3.6+.
 
 ```bash
 git clone https://github.com/ziyiyang2000/cli-utils.git
 cd cli-utils
 ```
 
-## Contributing
-Contributions are welcome! Please open an issue or PR.
+Then run the scripts with Python 3.6 or later.
 
 ## License
-MIT License - see [LICENSE](LICENSE) file.
+
+[MIT](LICENSE)
